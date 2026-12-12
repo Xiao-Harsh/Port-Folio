@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f4f2ee" />
+  <meta name="color-scheme" content="light only" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23000000'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,-apple-system,sans-serif' font-weight='700' font-size='34' fill='%23ffffff'%3EP%3C/text%3E%3C/svg%3E"
+  />
+  <title>Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Harsh Kumar (Xiao-Harsh), a Software Developer and B.Tech CSE student in New Delhi building Java, Spring Boot, Redis, and React applications."
+  />
+  <link rel="canonical" href="https://xiaoharsh.me/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Portfolio" />
+  <meta
+    property="og:description"
+    content="Portfolio of Harsh Kumar (Xiao-Harsh), a Software Developer and B.Tech CSE student in New Delhi building Java, Spring Boot, Redis, and React applications."
+  />
+  <meta property="og:url" content="https://xiaoharsh.me/" />
+  <meta property="og:image" content="https://xiaoharsh.me/images/sonexa-midnight-protocol.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Portfolio" />
+  <meta
+    name="twitter:description"
+    content="Portfolio of Harsh Kumar (Xiao-Harsh), a Software Developer and B.Tech CSE student in New Delhi building Java, Spring Boot, Redis, and React applications."
+  />
+  <meta name="twitter:image" content="https://xiaoharsh.me/images/sonexa-midnight-protocol.webp" />
+
+  <link rel="preload" as="font" type="font/woff2" href="./fonts/bricolage-grotesque-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="./fonts/instrument-sans-latin.woff2" crossorigin />
+  <style>
+    @font-face {
+      font-family: "Bricolage Grotesque";
+      font-style: normal;
+      font-weight: 200 800;
+      font-stretch: 75% 100%;
+      font-display: swap;
+      src: url("./fonts/bricolage-grotesque-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Instrument Sans";
+      font-style: normal;
+      font-weight: 400 700;
+      font-stretch: 100%;
+      font-display: swap;
+      src: url("./fonts/instrument-sans-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+    @font-face {
+      font-family: "Instrument Sans";
+      font-style: italic;
+      font-weight: 400 700;
+      font-stretch: 100%;
+      font-display: swap;
+      src: url("./fonts/instrument-sans-italic-latin.woff2") format("woff2");
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+    }
+  </style>
+  <noscript><style>html .page{opacity:1!important}</style></noscript>
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+    document.documentElement.classList.add("js");
+    window.__goFallback = setTimeout(function () {
+      document.documentElement.classList.add("go");
+      document.documentElement.classList.remove("intro-lock");
+    }, 2500);
+    if ((!location.hash || location.hash === "#work" || location.hash === "#top") && window.scrollY < 40) {
+      document.documentElement.classList.add("intro-lock");
+      window.scrollTo(0, 0);
+    }
+  </script>
+</head>
+<body id="top">
+  <div id="root"></div>
+  <script type="module" src="./src/main.jsx"></script>
+</body>
+</html>

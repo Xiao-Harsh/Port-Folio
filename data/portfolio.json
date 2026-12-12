@@ -1,0 +1,224 @@
+{
+  "githubUsername": "Xiao-Harsh",
+  "profile": {
+    "monogram": "hk.",
+    "name": "Harsh Kumar",
+    "handle": "Xiao-Harsh",
+    "role": "Software Developer",
+    "availability": "Available for new opportunities",
+    "location": "New Delhi, India",
+    "email": "xiao@gmail.com",
+    "resumeUrl": "https://xiaoharsh.me/Resume.pdf",
+    "website": "https://xiaoharsh.me/",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/188210568?v=4",
+    "portraitUrl": "./images/profile-640.webp"
+  },
+  "socials": [
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "@Xiao-Harsh",
+      "url": "https://github.com/Xiao-Harsh"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "harsh-kumar06newdelhi",
+      "url": "https://www.linkedin.com/in/harsh-kumar06newdelhi/"
+    },
+    {
+      "id": "twitter",
+      "label": "X / Twitter",
+      "handle": "@imharshsingh_",
+      "url": "https://x.com/imharshsingh_"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@im.harshsingh_",
+      "url": "https://www.instagram.com/im.harshsingh_?igsh=MW96bWFpc2FsNTUzOA=="
+    },
+    {
+      "id": "codolio",
+      "label": "Codolio",
+      "handle": "xiaoHarsh",
+      "url": "https://codolio.com/profile/xiaoHarsh"
+    },
+    {
+      "id": "resume",
+      "label": "Resume",
+      "handle": "PDF",
+      "url": "https://xiaoharsh.me/Resume.pdf"
+    }
+  ],
+  "about": {
+    "lead": "I’m Harsh Kumar, a 3rd-year B.Tech Computer Science student in New Delhi, building resilient backend systems & full-stack web products.",
+    "paragraphs": [
+      "I primarily work with Java and enjoy sharpening my engineering craft through hands-on software projects and practical coding—moving naturally between clean OOP & database architecture and responsive frontend interfaces.",
+      "With 300+ DSA problems solved and a 9.14 CGPA at Galgotias University, I’m currently deepening my skills in Spring Boot, Redis caching, backend architecture, and modern web development."
+    ],
+    "highlights": [
+      {
+        "term": "Java & Spring Boot",
+        "detail": "Core Language · 170+ DSA"
+      },
+      {
+        "term": "React & TypeScript",
+        "detail": "Frontend Architecture"
+      },
+      {
+        "term": "C & Python",
+        "detail": "Systems & Scripting"
+      },
+      {
+        "term": "MySQL, Redis & Firebase",
+        "detail": "Data & Caching"
+      },
+      {
+        "term": "B.Tech CSE · 9.14 CGPA",
+        "detail": "Galgotias University"
+      },
+      {
+        "term": "300+ DSA Solved",
+        "detail": "Codolio · xiaoHarsh"
+      },
+      {
+        "term": "GitHub & Vercel",
+        "detail": "CI/CD & Deployment"
+      },
+      {
+        "term": "& open to roles",
+        "detail": "Software Developer"
+      }
+    ]
+  },
+  "journeyCards": [
+    {
+      "kicker": "Building",
+      "title": "software",
+      "subtitle": "Java, Spring Boot & React",
+      "image": "./images/profile-640.webp",
+      "accent": "#dfeaf0"
+    },
+    {
+      "kicker": "Craft &",
+      "title": "workspace",
+      "subtitle": "9.14 CGPA · Galgotias University",
+      "image": "./images/card-desk.webp",
+      "accent": "#e5dcd0"
+    },
+    {
+      "kicker": "Based in",
+      "title": "New Delhi",
+      "subtitle": "Home & roots",
+      "image": "./images/card-delhi.webp",
+      "accent": "#2d3b27"
+    },
+    {
+      "kicker": "300+ DSA",
+      "title": "problem solving",
+      "subtitle": "Clean code & algorithms",
+      "image": "./images/card-code.webp",
+      "accent": "#2b2724"
+    },
+    {
+      "kicker": "Deep focus",
+      "title": "music",
+      "subtitle": "Creator of Sonexa",
+      "image": "./images/card-music.webp",
+      "accent": "#1e1612"
+    }
+  ],
+  "projects": [
+    {
+      "id": "sonexa",
+      "repo": "Sonexa",
+      "eyebrow": "Sonexa",
+      "category": "Full-stack & Web3",
+      "title": "Decentralized music streaming with multi-node failover",
+      "cta": "Case study",
+      "description": "A modern, decentralized music player built with React 19, Spring Boot 3, and Redis, powered by the Audius Protocol. Features dynamic node failover routing and low-latency query caching for uninterrupted audio streaming.",
+      "tech": [
+        "React",
+        "Spring Boot",
+        "Redis",
+        "Audius Protocol"
+      ],
+      "liveUrl": "https://sonexamusic.vercel.app/",
+      "githubUrl": "https://github.com/Xiao-Harsh/Sonexa",
+      "image": "./images/sonexa-midnight-protocol.webp"
+    },
+    {
+      "id": "retrokey",
+      "repo": "RetroKey",
+      "eyebrow": "Retrokey",
+      "category": "Java & OOP",
+      "title": "Mirror typing reflex game built with JDBC & Servlets",
+      "cta": "Explore project →",
+      "description": "A technical logic and typing challenge application. Engineered the core application structure utilizing robust Java OOP principles and Garbage Collection. Optimized database interactions for seamless user state management.",
+      "tech": [
+        "Java",
+        "SQL",
+        "OOP Architecture",
+        "Data Structures"
+      ],
+      "liveUrl": "",
+      "githubUrl": "https://github.com/Xiao-Harsh/RetroKey",
+      "image": "./images/retrokey-keyboard.webp"
+    },
+    {
+      "id": "xiwat",
+      "repo": "Xiwat",
+      "eyebrow": "Xiwat Watch Store",
+      "category": "E-commerce frontend",
+      "title": "Real-time watch store with zero-bloat state logic",
+      "cta": "Explore project →",
+      "description": "A high-performance e-commerce frontend. Built complex state management logic to handle real-time product querying, dynamic filtering, and cart operations without relying on heavy external libraries.",
+      "tech": [
+        "React",
+        "JavaScript",
+        "CSS Grid",
+        "State Management"
+      ],
+      "liveUrl": "https://xiwat.vercel.app/",
+      "githubUrl": "https://github.com/Xiao-Harsh/Xiwat",
+      "image": "./images/xiwat-watch.webp"
+    },
+    {
+      "id": "focuslock",
+      "repo": "FocusLock",
+      "eyebrow": "FocusLock",
+      "category": "Productivity app",
+      "title": "A task manager that forces you to finish",
+      "cta": "Explore project →",
+      "description": "An opinionated focus & execution task manager designed to eliminate context switching—locking active work sessions until deliverables are completed.",
+      "tech": [
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Local State"
+      ],
+      "liveUrl": "",
+      "githubUrl": "https://github.com/Xiao-Harsh/FocusLock",
+      "image": ""
+    },
+    {
+      "id": "algobuddy",
+      "repo": "Xiao-AlgoBuddy",
+      "eyebrow": "AlgoBuddy",
+      "category": "DSA visualizer",
+      "title": "Interactive algorithm flows & 300+ coding problems",
+      "cta": "Explore project →",
+      "description": "Visualizing core Data Structures & Algorithms step-by-step alongside continuous competitive coding practice across Java, C, and Python.",
+      "tech": [
+        "JavaScript",
+        "Algorithms",
+        "Data Structures",
+        "Visualization"
+      ],
+      "liveUrl": "",
+      "githubUrl": "https://github.com/Xiao-Harsh/Xiao-AlgoBuddy",
+      "image": ""
+    }
+  ]
+}
